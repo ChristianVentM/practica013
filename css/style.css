@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Bebas+Neue&family=Bitcount+Grid+Double+Ink:wght@100..900&family=Fjalla+One&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+*{
+    /*quita el margen de la pajina*/
+   margin: 0;
+   border: 0;
+   box-sizing: border-box;
+}html{
+    height: 100vh;
+}
+body {
+    height: 100%;
+    background: linear-gradient(225deg, #f8f4ff 0.000%, #ede3e6 25.000%, #d5cfc7 50.000%, #b7b8af 75.000%, #989f9d 100.000%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.divprincipal{
+    height: 280px;
+    width: 470px;
+    box-shadow: 0 0 15px black;
+    border-radius: 20px;
+    padding: 10px;
+    display: flex;
+    flex-direction:row;
+    transition:0.3s;/*poner movimiento a la etiqueta*/
+   
+}
+ .divprincipal:hover{
+    transform:translateY(-5px);
+    }
+
+#foto{   
+     width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: flex;
+}
+    
+
+.images{
+    display: flex;
+    flex-direction: row;/*alinea los elementos ya sea en columna "column"o fila "row"*/
+    align-items: center;/*alinea los elementos de forma vertical*/
+    border-right: 2px solid rgb(21, 9, 129);/*linea de divición*/
+    padding-right: 10px;/*margen de la linea de divicion*/
+}
+   
+.titulo{
+    font-size: 1.55rem;/*tamaño de letra*/
+    font-weight: 100;/*grosor de la letra*/
+    font-family: "Bebas Neue", sans-serif;/*tipo de letra*/
+    color: grey;
+}
+
+.texto{
+    font-size: 0.95rem;/*tamaño de letra*/
+    color: black;
+    margin: 0px 13px;
+    width: 100%;
+}
+.text{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding: 0 20px;/*mueve el texto de forma vertical en gargen y texto*/
+    line-height: 1.3;/*espacio entre lineas de texto*/
+    
+}
+   
+  
+.boton{
+    border: none;
+    text-decoration: none;
+    color: rgb(255, 243, 243);
+    border-radius: 7px;/*curvatura de el cuadro del boton*/
+    width: 115px;
+    height: 20px;
+    margin: 15px;/*deja margen de el cuadro*/
+    background: linear-gradient(180deg, #4a4e55 0.000%, #595c65 25.000%, #696c77 50.000%, #7a7d8b 75.000%, #8b8fa0 100.000%);
+}
+
